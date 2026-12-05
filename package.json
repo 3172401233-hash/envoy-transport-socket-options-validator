@@ -1,0 +1,32 @@
+{
+  "name": "envoy-transport-socket-options-validator",
+  "version": "1.0.0",
+  "description": "Deterministic validator/simulator for per-endpoint Envoy transport socket, TLS, ALPN, SNI and socket-option identity in connection-pool reuse. No real TLS is established.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./examples/demo-scenario.js": "./examples/demo-scenario.js",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node examples/scenario.js",
+    "demo:json": "node examples/scenario.js --json"
+  },
+  "keywords": [
+    "envoy",
+    "tls",
+    "alpn",
+    "sni",
+    "connection-pool",
+    "transport-socket",
+    "socket-options",
+    "node-test"
+  ]
+}
